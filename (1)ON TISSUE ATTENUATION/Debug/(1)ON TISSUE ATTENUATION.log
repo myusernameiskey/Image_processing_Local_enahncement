@@ -1,0 +1,19 @@
+﻿  main.cpp
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(32): error C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\stdio.h(1769): note: see declaration of 'sprintf'
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(33): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\string.h(119): note: see declaration of 'strcpy'
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(34): error C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\string.h(90): note: see declaration of 'strcat'
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(37): error C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\stdio.h(205): note: see declaration of 'fopen'
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(66): error C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\stdio.h(1769): note: see declaration of 'sprintf'
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(67): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\string.h(119): note: see declaration of 'strcpy'
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(68): error C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\string.h(90): note: see declaration of 'strcat'
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(70): error C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  c:\program files (x86)\windows kits\10\include\10.0.10240.0\ucrt\stdio.h(205): note: see declaration of 'fopen'
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(55): warning C4101: 'q': unreferenced local variable
+e:\우리엔_2021과제\code_c++\1)local_enhance\(1)on tissue attenuation\(1)on tissue attenuation\main.cpp(110): error C2059: syntax error: '}'
