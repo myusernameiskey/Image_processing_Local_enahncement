@@ -11,8 +11,8 @@
 using std::array; using std::remove;
 using namespace std;
 
-std::string path = "E:/¿ì¸®¿£_2021°úÁ¦/Test¿µ»ó/1)1st_Image/1st_Image";
-std::string path_Save = "E:/¿ì¸®¿£_2021°úÁ¦/Code_c++/1)Local_enhance";
+std::string path = "E:/___/Testì˜ìƒ/1)1st_Image/1st_Image";
+std::string path_Save = "E:/___/Code_c++/1)Local_enhance";
 
 float mean(float* array, int size) {
 	float sum = 0.0;
@@ -345,25 +345,25 @@ unsigned short* DeadpixelCal(unsigned short* img, int sizeX, int sizeY) {
 	unsigned int right_index, left_index, botten_index, top_index;
 
 	for (int i = 0; i < count; i++) {
-		if ((img_max_map[i] / sizeX) == sizeX - 1) {//ÃÖ ÇÏ´Ü
+		if ((img_max_map[i] / sizeX) == sizeX - 1) {//ìµœ í•˜ë‹¨
 			right_index = sizeX*(sizeX - 2) + mod_fuction(img_max_map[i], sizeX);
 		}
 		else {
 			right_index = sizeX*((img_max_map[i] / sizeX) + 1) + mod_fuction(img_max_map[i], sizeX);
 		}
-		if ((img_max_map[i] / sizeX) == 0) {// ÃÖ »ó´Ü
+		if ((img_max_map[i] / sizeX) == 0) {// ìµœ ìƒë‹¨
 			left_index = sizeX + mod_fuction(img_max_map[i], sizeX);
 		}
 		else {
 			left_index = sizeX* ((img_max_map[i] / sizeX) - 1) + mod_fuction(img_max_map[i], sizeX);
 		}
-		if (mod_fuction(img_max_map[i], sizeY) == 0) {//ÃÖ ÁÂÃø
+		if (mod_fuction(img_max_map[i], sizeY) == 0) {//ìµœ ì¢Œì¸¡
 			botten_index = img_max_map[i] - 1;
 		}
 		else {
 			botten_index = img_max_map[i] + 1;
 		}
-		if (mod_fuction(img_max_map[i], sizeY) == 1) {// ÃÖ ¿ìÃø
+		if (mod_fuction(img_max_map[i], sizeY) == 1) {// ìµœ ìš°ì¸¡
 			top_index = img_max_map[i] + 1;
 		}
 		else {
@@ -483,22 +483,22 @@ int main()
 	int Dimension[1], ith, filter_size;
 	float gamma, alpha;
 	string crop_option;
-	Dimension[0] = 3072;	////input: x size Å©±â
-	Dimension[1] = 3072;	////input: y size Å©±â
-	ith =15;					////input: ¸î ¹øÂ° µ¥ÀÌÅÍ ÀÎÁö?
-	filter_size = 3;		////input: local enhancementÀÇ ÇÊÅÍ »çÀÌÁî
-	gamma = 0.1;			////input: local enhancementÀÇ gamma ¿şÀÌÆ®(¹à±â ¼ººĞ)
-	alpha = 0.1;			////input: local enhancementÀÇ alpha ¿şÀÌÆ®(¿§Áö µî °­ÇÑ ¼ººĞ)
-	crop_option = "on";		////input: activation ¿µ¿ª crop ¿©ºÎ
+	Dimension[0] = 3072;	////input: x size í¬ê¸°
+	Dimension[1] = 3072;	////input: y size í¬ê¸°
+	ith =15;					////input: ëª‡ ë²ˆì§¸ ë°ì´í„° ì¸ì§€?
+	filter_size = 3;		////input: local enhancementì˜ í•„í„° ì‚¬ì´ì¦ˆ
+	gamma = 0.1;			////input: local enhancementì˜ gamma ì›¨ì´íŠ¸(ë°ê¸° ì„±ë¶„)
+	alpha = 0.1;			////input: local enhancementì˜ alpha ì›¨ì´íŠ¸(ì—£ì§€ ë“± ê°•í•œ ì„±ë¶„)
+	crop_option = "on";		////input: activation ì˜ì—­ crop ì—¬ë¶€
 
-	////Data loading ºÎºĞ
+	////Data loading ë¶€ë¶„
 	unsigned short *O_Data = readImageData_slice(Dimension[0], Dimension[1], ith);
-	////Dead pixel calibration ºÎºĞ
+	////Dead pixel calibration ë¶€ë¶„
 	DeadpixelCal(O_Data, Dimension[0], Dimension[1]);
 
 	unsigned short * Input_Data_crop;
 	int * crop_index;
-	////activation ¿µ¿ª crop ºÎºĞ
+	////activation ì˜ì—­ crop ë¶€ë¶„
 	if (crop_option == "on") {
 		tie(Input_Data_crop, crop_index) = crop_image(O_Data, Dimension);
 		writeImageData_slice(Input_Data_crop, crop_index[0], crop_index[1], string("Cropped"), ith);
@@ -515,23 +515,23 @@ int main()
 	for (int i = 0; i < Dimension[0] * Dimension[1]; i++) {
 		Input_Data[i] = Input_Data_crop[i];
 	}
-	////»ç¿ëÇÏ´Â parameter Á¤ÀÇ
+	////ì‚¬ìš©í•˜ëŠ” parameter ì •ì˜
 	Values Values;
 	Values = Sensor_value(Input_Data, Dimension[0], Dimension[1], filter_size);
 
 	float *img_reverse = new float[Dimension[0] * Dimension[1]];
 	memset(img_reverse, 0, sizeof(float)*Dimension[0] * Dimension[1]);
-	////¿µ»ó ¹İÀü ÆÄÆ®
+	////ì˜ìƒ ë°˜ì „ íŒŒíŠ¸
 	for (int i = 0; i < Dimension[0] * Dimension[1]; i++) {
 		img_reverse[i] = float(Input_Data[i]) / Values.sensor;
 		img_reverse[i] = 1 - img_reverse[i];
 	}
 
-	////filter size µû¶ó padding ºÎºĞ
+	////filter size ë”°ë¼ padding ë¶€ë¶„
 	float *padded_img = Padded_slice_replicate(img_reverse, Dimension[0], Dimension[1], filter_size, Values);
-	////E high map Á¦ÀÛ
+	////E high map ì œì‘
 	float *E_High_map = E_high_Calcu(padded_img, Dimension[0], Dimension[1], filter_size, Values);
-	////local enhancement °á°úºÎ
+	////local enhancement ê²°ê³¼ë¶€
 	float *E_result_map = E_result_Calcu(padded_img, E_High_map, Dimension[0], Dimension[1], filter_size, gamma, alpha, Values);
 
 	////14bit saving
@@ -548,6 +548,7 @@ int main()
 	writeImageData_slice_FloattoShort(E_result_map, Dimension[0], Dimension[1], string("Result"), ith);
 	printf("end");
 }
+
 
 
 
